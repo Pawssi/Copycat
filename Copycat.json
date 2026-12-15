@@ -1,0 +1,12 @@
+{
+  "Author": "Pawssi",
+  "Name": "Copycat",
+  "Punchline": "Copy the pose from another player's Adventurer Plate.",
+  "Description": "Open a plate, copy its pose, then paste it into your portrait editor. Type /copycat.",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "portrait",
+    "pose",
+    "adventurer plate"
+  ]
+}

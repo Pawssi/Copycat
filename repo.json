@@ -1,0 +1,21 @@
+[
+  {
+    "Author": "Pawssi",
+    "Name": "Copycat",
+    "Punchline": "Copy the pose from another player's Adventurer Plate.",
+    "Description": "Open a plate, copy its pose, then paste it into your portrait editor. Type /copycat.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "portrait",
+      "pose",
+      "adventurer plate"
+    ],
+    "InternalName": "Copycat",
+    "AssemblyVersion": "0.1.0.0",
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/Pawssi/Copycat",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Pawssi/Copycat/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Pawssi/Copycat/main/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Pawssi/Copycat/main/latest.zip"
+  }
+]
