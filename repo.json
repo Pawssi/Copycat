@@ -16,6 +16,7 @@
     "RepoUrl": "https://github.com/Pawssi/Copycat",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/Pawssi/Copycat/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/Pawssi/Copycat/main/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Pawssi/Copycat/main/latest.zip"
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Pawssi/Copycat/main/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Pawssi/Copycat/main/icon.png"
   }
 ]
